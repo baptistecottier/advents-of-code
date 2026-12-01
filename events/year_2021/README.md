@@ -13,13 +13,13 @@
 
 | Day | Puzzle | Python |  | Rust |  |
 | --: | :-- | :-- | --: | :-- | --: |
-| 1 | [Sonar Sweep](https://adventofcode.com/2021/day/1) | `█` [★★](day_01/day_01.py) | < 1 ms | `█` [★★](day_01/day_01.rs) | 3 ms |
-| 2 | [Dive!](https://adventofcode.com/2021/day/2) | `█` [★★](day_02/day_02.py) | < 1 ms | `█` [★★](day_02/day_02.rs) | 3 ms |
-| 3 | [Binary Diagnostic](https://adventofcode.com/2021/day/3) | `█` [★★](day_03/day_03.py) | 1 ms | ` ` [☆☆](day_03/day_03.rs) | build error |
+| 1 | [Sonar Sweep](https://adventofcode.com/2021/day/1) | `█` [★★](day_01/day_01.py) | < 1 ms | `█` [★★](day_01/day_01.rs) | 3 ms † |
+| 2 | [Dive!](https://adventofcode.com/2021/day/2) | `█` [★★](day_02/day_02.py) | < 1 ms | `█` [★★](day_02/day_02.rs) | 3 ms † |
+| 3 | [Binary Diagnostic](https://adventofcode.com/2021/day/3) | `█` [★★](day_03/day_03.py) | 1 ms | ` ` [☆☆](day_03/day_03.rs) | build error † |
 | 4 | [Giant Squid](https://adventofcode.com/2021/day/4) | `█` [★★](day_04/day_04.py) | 12 ms | ` ` ☆☆ |  |
 | 5 | [Hydrothermal Venture](https://adventofcode.com/2021/day/5) | `█` [★★](day_05/day_05.py) | 119 ms | ` ` ☆☆ |  |
-| 6 | [Lanternfish](https://adventofcode.com/2021/day/6) | `█` [★★](day_06/day_06.py) | < 1 ms | `█` [★★](day_06/day_06.rs) | 3 ms |
-| 7 | [The Treachery of Whales](https://adventofcode.com/2021/day/7) | `█` [★★](day_07/day_07.py) | < 1 ms | `█` [★★](day_07/day_07.rs) | 3 ms |
+| 6 | [Lanternfish](https://adventofcode.com/2021/day/6) | `█` [★★](day_06/day_06.py) | < 1 ms | `█` [★★](day_06/day_06.rs) | 3 ms † |
+| 7 | [The Treachery of Whales](https://adventofcode.com/2021/day/7) | `█` [★★](day_07/day_07.py) | < 1 ms | `█` [★★](day_07/day_07.rs) | 3 ms † |
 | 8 | [Seven Segment Search](https://adventofcode.com/2021/day/8) | `█` [★★](day_08/day_08.py) | 2 ms | ` ` ☆☆ |  |
 | 9 | [Smoke Basin](https://adventofcode.com/2021/day/9) | `█` [★★](day_09/day_09.py) | 14 ms | ` ` ☆☆ |  |
 | 10 | [Syntax Scoring](https://adventofcode.com/2021/day/10) | `█` [★★](day_10/day_10.py) | < 1 ms | ` ` ☆☆ |  |
@@ -39,4 +39,4 @@
 | 24 | [Arithmetic Logic Unit](https://adventofcode.com/2021/day/24) | ` ` [☆☆](day_24/day_24.py) | < 1 ms | ` ` ☆☆ |  |
 | 25 | [Sea Cucumber](https://adventofcode.com/2021/day/25) | `█` [★☆](day_25/day_25.py) | 1.3 s | ` ` ☆☆ |  |
 
-<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 1 December 2026</sub>
+<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>† measured on code that differs from the last commit<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 1 December 2026</sub>

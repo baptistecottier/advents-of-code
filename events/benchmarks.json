@@ -286,7 +286,7 @@
     "12": {"title": "Christmas Tree Farm", "python": {"status": "solved", "parts": ["ok"], "time": 0.0014, "date": "2026-10-14", "code": "5e94b2f19164"}, "rust": {"status": "wrong", "parts": ["wrong"], "time": 0.0027, "date": "2026-10-14", "code": "c3aa5b8f4e20"}}
   },
   "2026": {
-    "1": {"title": "Dusty Shed", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0082, "date": "2026-12-01", "code": "5a291c0b686f"}}
+    "1": {"title": "Dusty Shed", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0082, "date": "2026-12-01", "code": "5a291c0b686f"}, "rust": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0099, "date": "2026-12-01", "code": "a5912c50f84f"}}
   }
   }
 }

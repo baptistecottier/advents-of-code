@@ -4,16 +4,16 @@
 
 | | Python | Rust |
 | :-- | --: | --: |
-| Stars | 2/24 | 0/24 |
-| `█` solved in under 10 s | 1 | 0 |
+| Stars | 2/24 | 2/24 |
+| `█` solved in under 10 s | 1 | 1 |
 | `▓` solved in under 5 min | 0 | 0 |
 | `░` one part only | 0 | 0 |
-| ` ` not solved | 11 | 12 |
-| Time of solved days | 8 ms | – |
+| ` ` not solved | 11 | 11 |
+| Time of solved days | 8 ms | 10 ms |
 
 | Day | Puzzle | Python |  | Rust |  |
 | --: | :-- | :-- | --: | :-- | --: |
-| 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | `█` [★★](day_01/day_01.py) | 8 ms | ` ` ☆☆ |  |
+| 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | `█` [★★](day_01/day_01.py) | 8 ms | `█` [★★](day_01/day_01.rs) | 10 ms |
 | 2 | [Day 2](https://adventofcode.com/2026/day/2) | ` ` ☆☆ |  | ` ` ☆☆ |  |
 | 3 | [Day 3](https://adventofcode.com/2026/day/3) | ` ` ☆☆ |  | ` ` ☆☆ |  |
 | 4 | [Day 4](https://adventofcode.com/2026/day/4) | ` ` ☆☆ |  | ` ` ☆☆ |  |
