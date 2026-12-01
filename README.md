@@ -1,6 +1,6 @@
 # Advent of Code Solutions
 
-Solutions for [Advent of Code](https://adventofcode.com) in Python and Rust, submitted with [Puzzle Submitter](#puzzle-submitter).
+Solutions for [Advent of Code](https://adventofcode.com) in Python and Rust, submitted with [Puzzle Submitter](https://marketplace.visualstudio.com/items?itemName=baptistecottier.puzzle-submitter), a free VS Code extension I wrote.
 
 *Thanks [Scotow](https://github.com/scotow) for the initial framework and precious coding advice.*
 
@@ -9,6 +9,7 @@ Solutions for [Advent of Code](https://adventofcode.com) in Python and Rust, sub
 
 | Year | Python | ★ | Rust | ★ |
 | :-- | :-- | --: | :-- | --: |
+| [2026](events/year_2026/README.md) | `█    ` `     ` `  ` | 2/24 | `     ` `     ` `  ` | 0/24 |
 | [2025](events/year_2025/README.md) | `█████` `█████` `██` | 24/24 | `░    ` `     ` `  ` | 1/24 |
 | [2024](events/year_2024/README.md) | `█████` `█████` `█████` `█████` `█████` | 50/50 | `█████` ` ███ ` `█ ██ ` `     ` `     ` | 22/50 |
 | [2023](events/year_2023/README.md) | `████░` `████ ` `█████` `███░ ` ` ██░ ` | 39/50 | `██ █ ` `██ █ ` `     ` `     ` `     ` | 12/50 |
@@ -20,26 +21,7 @@ Solutions for [Advent of Code](https://adventofcode.com) in Python and Rust, sub
 | [2017](events/year_2017/README.md) | `█████` `█████` `█████` `█████` `███▓█` | 50/50 | `█████` `█ ██ ` `█ █ █` ` █   ` `     ` | 24/50 |
 | [2016](events/year_2016/README.md) | `████▓` `█████` `███▓█` `█████` `█████` | 50/50 | `████▓` `█████` `██ ▓█` `████ ` `  ██ ` | 40/50 |
 | [2015](events/year_2015/README.md) | `█████` `█████` `█████` `█████` `█▓███` | 50/50 | `█████` ` ████` `█████` `█████` `█ ███` | 45/50 |
-| **Total** | `█` 235 `▓` 9 `░` 5 ` ` 13 | **491/524** | `█` 99 `▓` 2 `░` 1 ` ` 160 | **202/524** |
+| **Total** | `█` 236 `▓` 9 `░` 5 ` ` 24 | **493/548** | `█` 99 `▓` 2 `░` 1 ` ` 172 | **202/548** |
 
-<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 23 October 2026</sub>
+<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 1 December 2026</sub>
 <!-- scoreboard:end -->
-
-## Puzzle Submitter
-
-<img align="right" width="280" src="https://github.com/baptistecottier/puzzle-submitter-vscode/raw/HEAD/media/demo.gif" alt="Puzzle Submitter sidebar panel and Puzzles tree">
-
-Inputs are fetched, solutions run and answers submitted without leaving VS Code, with
-[Puzzle Submitter](https://marketplace.visualstudio.com/items?itemName=baptistecottier.puzzle-submitter),
-a free extension by the author of this repository.
-
-- **Five sites**: Advent of Code, Everybody Codes, Codyssi, i18n-puzzles and Coding Quest.
-- **No typing**: the puzzle is detected from the file you have open.
-- **Inputs cached, answers submitted** for Advent of Code and Everybody Codes; copied to
-  the clipboard for the other sites.
-- **Python runs as is**: define `solver(data)`, and optionally `preprocessing(data)`, like
-  every solution here. Any other language works through a run command.
-- **No wasted attempt**: an answer that contradicts a confirmed one asks before being sent.
-
-[Install from the Marketplace](https://marketplace.visualstudio.com/items?itemName=baptistecottier.puzzle-submitter)
-· [Source on GitHub](https://github.com/baptistecottier/puzzle-submitter-vscode)

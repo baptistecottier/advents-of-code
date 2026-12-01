@@ -1,5 +1,5 @@
 {
-  "meta": {"timeout": 300, "machine": "Apple M3", "date": "2026-10-23", "python": "3.12.13", "rust": "1.99.0"},
+  "meta": {"timeout": 300, "machine": "Apple M3", "date": "2026-12-01", "python": "3.12.13", "rust": "1.99.0"},
   "years": {
   "2015": {
     "1": {"title": "Not Quite Lisp", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0003, "date": "2026-10-14", "code": "23788b5eb480"}, "rust": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0032, "date": "2026-10-14", "code": "73e8fc51b859"}},
@@ -284,6 +284,9 @@
     "10": {"title": "Factory", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.7207, "date": "2026-10-14", "code": "935037e0026e"}, "rust": {"status": "wrong", "parts": ["wrong", "wrong"], "time": 0.0025, "date": "2026-10-14", "code": "ffac24dba5b5"}},
     "11": {"title": "Reactor", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.1035, "date": "2026-10-14", "code": "6206231f726a"}, "rust": {"status": "wrong", "parts": ["wrong", "wrong"], "time": 0.0028, "date": "2026-10-14", "code": "65e6c33f99fb"}},
     "12": {"title": "Christmas Tree Farm", "python": {"status": "solved", "parts": ["ok"], "time": 0.0014, "date": "2026-10-14", "code": "5e94b2f19164"}, "rust": {"status": "wrong", "parts": ["wrong"], "time": 0.0027, "date": "2026-10-14", "code": "c3aa5b8f4e20"}}
+  },
+  "2026": {
+    "1": {"title": "Dusty Shed", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0082, "date": "2026-12-01", "code": "5a291c0b686f"}}
   }
   }
 }
