@@ -23,6 +23,7 @@ regex = "1.11.3"
 aho-corasick = "1.1.3"
 roots = "0.0.8"
 
+
 [[bin]]
 name = "2015-01"
 path = "../events/year_2015/day_01/day_01.rs"
@@ -244,21 +245,6 @@ path = "../events/year_2016/day_19/day_19.rs"
 
 
 [[bin]]
-name = "2016-20"
-path = "../events/year_2016/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2016-21"
-path = "../events/year_2016/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2016-22"
-path = "../events/year_2016/day_22/day_22.rs"
-
-
-[[bin]]
 name = "2016-23"
 path = "../events/year_2016/day_23/day_23.rs"
 
@@ -266,11 +252,6 @@ path = "../events/year_2016/day_23/day_23.rs"
 [[bin]]
 name = "2016-24"
 path = "../events/year_2016/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2016-25"
-path = "../events/year_2016/day_25/day_25.rs"
 
 
 [[bin]]
@@ -304,11 +285,6 @@ path = "../events/year_2017/day_06/day_06.rs"
 
 
 [[bin]]
-name = "2017-07"
-path = "../events/year_2017/day_07/day_07.rs"
-
-
-[[bin]]
 name = "2017-08"
 path = "../events/year_2017/day_08/day_08.rs"
 
@@ -316,11 +292,6 @@ path = "../events/year_2017/day_08/day_08.rs"
 [[bin]]
 name = "2017-09"
 path = "../events/year_2017/day_09/day_09.rs"
-
-
-[[bin]]
-name = "2017-10"
-path = "../events/year_2017/day_10/day_10.rs"
 
 
 [[bin]]
@@ -339,63 +310,13 @@ path = "../events/year_2017/day_13/day_13.rs"
 
 
 [[bin]]
-name = "2017-14"
-path = "../events/year_2017/day_14/day_14.rs"
-
-
-[[bin]]
 name = "2017-15"
 path = "../events/year_2017/day_15/day_15.rs"
 
 
 [[bin]]
-name = "2017-16"
-path = "../events/year_2017/day_16/day_16.rs"
-
-
-[[bin]]
 name = "2017-17"
 path = "../events/year_2017/day_17/day_17.rs"
-
-
-[[bin]]
-name = "2017-18"
-path = "../events/year_2017/day_18/day_18.rs"
-
-
-[[bin]]
-name = "2017-19"
-path = "../events/year_2017/day_19/day_19.rs"
-
-
-[[bin]]
-name = "2017-20"
-path = "../events/year_2017/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2017-21"
-path = "../events/year_2017/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2017-22"
-path = "../events/year_2017/day_22/day_22.rs"
-
-
-[[bin]]
-name = "2017-23"
-path = "../events/year_2017/day_23/day_23.rs"
-
-
-[[bin]]
-name = "2017-24"
-path = "../events/year_2017/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2017-25"
-path = "../events/year_2017/day_25/day_25.rs"
 
 
 [[bin]]
@@ -414,11 +335,6 @@ path = "../events/year_2018/day_03/day_03.rs"
 
 
 [[bin]]
-name = "2018-04"
-path = "../events/year_2018/day_04/day_04.rs"
-
-
-[[bin]]
 name = "2018-05"
 path = "../events/year_2018/day_05/day_05.rs"
 
@@ -429,101 +345,6 @@ path = "../events/year_2018/day_06/day_06.rs"
 
 
 [[bin]]
-name = "2018-07"
-path = "../events/year_2018/day_07/day_07.rs"
-
-
-[[bin]]
-name = "2018-08"
-path = "../events/year_2018/day_08/day_08.rs"
-
-
-[[bin]]
-name = "2018-09"
-path = "../events/year_2018/day_09/day_09.rs"
-
-
-[[bin]]
-name = "2018-10"
-path = "../events/year_2018/day_10/day_10.rs"
-
-
-[[bin]]
-name = "2018-11"
-path = "../events/year_2018/day_11/day_11.rs"
-
-
-[[bin]]
-name = "2018-12"
-path = "../events/year_2018/day_12/day_12.rs"
-
-
-[[bin]]
-name = "2018-13"
-path = "../events/year_2018/day_13/day_13.rs"
-
-
-[[bin]]
-name = "2018-14"
-path = "../events/year_2018/day_14/day_14.rs"
-
-
-[[bin]]
-name = "2018-15"
-path = "../events/year_2018/day_15/day_15.rs"
-
-
-[[bin]]
-name = "2018-16"
-path = "../events/year_2018/day_16/day_16.rs"
-
-
-[[bin]]
-name = "2018-17"
-path = "../events/year_2018/day_17/day_17.rs"
-
-
-[[bin]]
-name = "2018-18"
-path = "../events/year_2018/day_18/day_18.rs"
-
-
-[[bin]]
-name = "2018-19"
-path = "../events/year_2018/day_19/day_19.rs"
-
-
-[[bin]]
-name = "2018-20"
-path = "../events/year_2018/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2018-21"
-path = "../events/year_2018/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2018-22"
-path = "../events/year_2018/day_22/day_22.rs"
-
-
-[[bin]]
-name = "2018-23"
-path = "../events/year_2018/day_23/day_23.rs"
-
-
-[[bin]]
-name = "2018-24"
-path = "../events/year_2018/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2018-25"
-path = "../events/year_2018/day_25/day_25.rs"
-
-
-[[bin]]
 name = "2019-01"
 path = "../events/year_2019/day_01/day_01.rs"
 
@@ -531,121 +352,6 @@ path = "../events/year_2019/day_01/day_01.rs"
 [[bin]]
 name = "2019-02"
 path = "../events/year_2019/day_02/day_02.rs"
-
-
-[[bin]]
-name = "2019-03"
-path = "../events/year_2019/day_03/day_03.rs"
-
-
-[[bin]]
-name = "2019-04"
-path = "../events/year_2019/day_04/day_04.rs"
-
-
-[[bin]]
-name = "2019-05"
-path = "../events/year_2019/day_05/day_05.rs"
-
-
-[[bin]]
-name = "2019-06"
-path = "../events/year_2019/day_06/day_06.rs"
-
-
-[[bin]]
-name = "2019-07"
-path = "../events/year_2019/day_07/day_07.rs"
-
-
-[[bin]]
-name = "2019-08"
-path = "../events/year_2019/day_08/day_08.rs"
-
-
-[[bin]]
-name = "2019-09"
-path = "../events/year_2019/day_09/day_09.rs"
-
-
-[[bin]]
-name = "2019-10"
-path = "../events/year_2019/day_10/day_10.rs"
-
-
-[[bin]]
-name = "2019-11"
-path = "../events/year_2019/day_11/day_11.rs"
-
-
-[[bin]]
-name = "2019-12"
-path = "../events/year_2019/day_12/day_12.rs"
-
-
-[[bin]]
-name = "2019-13"
-path = "../events/year_2019/day_13/day_13.rs"
-
-
-[[bin]]
-name = "2019-14"
-path = "../events/year_2019/day_14/day_14.rs"
-
-
-[[bin]]
-name = "2019-15"
-path = "../events/year_2019/day_15/day_15.rs"
-
-
-[[bin]]
-name = "2019-16"
-path = "../events/year_2019/day_16/day_16.rs"
-
-
-[[bin]]
-name = "2019-17"
-path = "../events/year_2019/day_17/day_17.rs"
-
-
-[[bin]]
-name = "2019-18"
-path = "../events/year_2019/day_18/day_18.rs"
-
-
-[[bin]]
-name = "2019-19"
-path = "../events/year_2019/day_19/day_19.rs"
-
-
-[[bin]]
-name = "2019-20"
-path = "../events/year_2019/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2019-21"
-path = "../events/year_2019/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2019-22"
-path = "../events/year_2019/day_22/day_22.rs"
-
-
-[[bin]]
-name = "2019-23"
-path = "../events/year_2019/day_23/day_23.rs"
-
-
-[[bin]]
-name = "2019-24"
-path = "../events/year_2019/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2019-25"
-path = "../events/year_2019/day_25/day_25.rs"
 
 
 [[bin]]
@@ -689,91 +395,6 @@ path = "../events/year_2020/day_08/day_08.rs"
 
 
 [[bin]]
-name = "2020-09"
-path = "../events/year_2020/day_09/day_09.rs"
-
-
-[[bin]]
-name = "2020-10"
-path = "../events/year_2020/day_10/day_10.rs"
-
-
-[[bin]]
-name = "2020-11"
-path = "../events/year_2020/day_11/day_11.rs"
-
-
-[[bin]]
-name = "2020-12"
-path = "../events/year_2020/day_12/day_12.rs"
-
-
-[[bin]]
-name = "2020-13"
-path = "../events/year_2020/day_13/day_13.rs"
-
-
-[[bin]]
-name = "2020-14"
-path = "../events/year_2020/day_14/day_14.rs"
-
-
-[[bin]]
-name = "2020-15"
-path = "../events/year_2020/day_15/day_15.rs"
-
-
-[[bin]]
-name = "2020-16"
-path = "../events/year_2020/day_16/day_16.rs"
-
-
-[[bin]]
-name = "2020-17"
-path = "../events/year_2020/day_17/day_17.rs"
-
-
-[[bin]]
-name = "2020-18"
-path = "../events/year_2020/day_18/day_18.rs"
-
-
-[[bin]]
-name = "2020-19"
-path = "../events/year_2020/day_19/day_19.rs"
-
-
-[[bin]]
-name = "2020-20"
-path = "../events/year_2020/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2020-21"
-path = "../events/year_2020/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2020-22"
-path = "../events/year_2020/day_22/day_22.rs"
-
-
-[[bin]]
-name = "2020-23"
-path = "../events/year_2020/day_23/day_23.rs"
-
-
-[[bin]]
-name = "2020-24"
-path = "../events/year_2020/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2020-25"
-path = "../events/year_2020/day_25/day_25.rs"
-
-
-[[bin]]
 name = "2021-01"
 path = "../events/year_2021/day_01/day_01.rs"
 
@@ -789,16 +410,6 @@ path = "../events/year_2021/day_03/day_03.rs"
 
 
 [[bin]]
-name = "2021-04"
-path = "../events/year_2021/day_04/day_04.rs"
-
-
-[[bin]]
-name = "2021-05"
-path = "../events/year_2021/day_05/day_05.rs"
-
-
-[[bin]]
 name = "2021-06"
 path = "../events/year_2021/day_06/day_06.rs"
 
@@ -806,96 +417,6 @@ path = "../events/year_2021/day_06/day_06.rs"
 [[bin]]
 name = "2021-07"
 path = "../events/year_2021/day_07/day_07.rs"
-
-
-[[bin]]
-name = "2021-08"
-path = "../events/year_2021/day_08/day_08.rs"
-
-
-[[bin]]
-name = "2021-09"
-path = "../events/year_2021/day_09/day_09.rs"
-
-
-[[bin]]
-name = "2021-10"
-path = "../events/year_2021/day_10/day_10.rs"
-
-
-[[bin]]
-name = "2021-11"
-path = "../events/year_2021/day_11/day_11.rs"
-
-
-[[bin]]
-name = "2021-12"
-path = "../events/year_2021/day_12/day_12.rs"
-
-
-[[bin]]
-name = "2021-13"
-path = "../events/year_2021/day_13/day_13.rs"
-
-
-[[bin]]
-name = "2021-14"
-path = "../events/year_2021/day_14/day_14.rs"
-
-
-[[bin]]
-name = "2021-15"
-path = "../events/year_2021/day_15/day_15.rs"
-
-
-[[bin]]
-name = "2021-16"
-path = "../events/year_2021/day_16/day_16.rs"
-
-
-[[bin]]
-name = "2021-17"
-path = "../events/year_2021/day_17/day_17.rs"
-
-
-[[bin]]
-name = "2021-18"
-path = "../events/year_2021/day_18/day_18.rs"
-
-
-[[bin]]
-name = "2021-19"
-path = "../events/year_2021/day_19/day_19.rs"
-
-
-[[bin]]
-name = "2021-20"
-path = "../events/year_2021/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2021-21"
-path = "../events/year_2021/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2021-22"
-path = "../events/year_2021/day_22/day_22.rs"
-
-
-[[bin]]
-name = "2021-23"
-path = "../events/year_2021/day_23/day_23.rs"
-
-
-[[bin]]
-name = "2021-24"
-path = "../events/year_2021/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2021-25"
-path = "../events/year_2021/day_25/day_25.rs"
 
 
 [[bin]]
@@ -969,61 +490,6 @@ path = "../events/year_2022/day_14/day_14.rs"
 
 
 [[bin]]
-name = "2022-15"
-path = "../events/year_2022/day_15/day_15.rs"
-
-
-[[bin]]
-name = "2022-16"
-path = "../events/year_2022/day_16/day_16.rs"
-
-
-[[bin]]
-name = "2022-17"
-path = "../events/year_2022/day_17/day_17.rs"
-
-
-[[bin]]
-name = "2022-18"
-path = "../events/year_2022/day_18/day_18.rs"
-
-
-[[bin]]
-name = "2022-19"
-path = "../events/year_2022/day_19/day_19.rs"
-
-
-[[bin]]
-name = "2022-20"
-path = "../events/year_2022/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2022-21"
-path = "../events/year_2022/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2022-22"
-path = "../events/year_2022/day_22/day_22.rs"
-
-
-[[bin]]
-name = "2022-23"
-path = "../events/year_2022/day_23/day_23.rs"
-
-
-[[bin]]
-name = "2022-24"
-path = "../events/year_2022/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2022-25"
-path = "../events/year_2022/day_25/day_25.rs"
-
-
-[[bin]]
 name = "2023-01"
 path = "../events/year_2023/day_01/day_01.rs"
 
@@ -1034,18 +500,8 @@ path = "../events/year_2023/day_02/day_02.rs"
 
 
 [[bin]]
-name = "2023-03"
-path = "../events/year_2023/day_03/day_03.rs"
-
-
-[[bin]]
 name = "2023-04"
 path = "../events/year_2023/day_04/day_04.rs"
-
-
-[[bin]]
-name = "2023-05"
-path = "../events/year_2023/day_05/day_05.rs"
 
 
 [[bin]]
@@ -1059,93 +515,13 @@ path = "../events/year_2023/day_07/day_07.rs"
 
 
 [[bin]]
-name = "2023-08"
-path = "../events/year_2023/day_08/day_08.rs"
-
-
-[[bin]]
 name = "2023-09"
 path = "../events/year_2023/day_09/day_09.rs"
 
 
 [[bin]]
-name = "2023-10"
-path = "../events/year_2023/day_10/day_10.rs"
-
-
-[[bin]]
-name = "2023-11"
-path = "../events/year_2023/day_11/day_11.rs"
-
-
-[[bin]]
-name = "2023-12"
-path = "../events/year_2023/day_12/day_12.rs"
-
-
-[[bin]]
-name = "2023-13"
-path = "../events/year_2023/day_13/day_13.rs"
-
-
-[[bin]]
-name = "2023-14"
-path = "../events/year_2023/day_14/day_14.rs"
-
-
-[[bin]]
 name = "2023-15"
 path = "../events/year_2023/day_15/day_15.rs"
-
-
-[[bin]]
-name = "2023-16"
-path = "../events/year_2023/day_16/day_16.rs"
-
-
-[[bin]]
-name = "2023-17"
-path = "../events/year_2023/day_17/day_17.rs"
-
-
-[[bin]]
-name = "2023-18"
-path = "../events/year_2023/day_18/day_18.rs"
-
-
-[[bin]]
-name = "2023-19"
-path = "../events/year_2023/day_19/day_19.rs"
-
-
-[[bin]]
-name = "2023-20"
-path = "../events/year_2023/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2023-21"
-path = "../events/year_2023/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2023-22"
-path = "../events/year_2023/day_22/day_22.rs"
-
-
-[[bin]]
-name = "2023-23"
-path = "../events/year_2023/day_23/day_23.rs"
-
-
-[[bin]]
-name = "2023-24"
-path = "../events/year_2023/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2023-25"
-path = "../events/year_2023/day_25/day_25.rs"
 
 
 [[bin]]
@@ -1219,58 +595,8 @@ path = "../events/year_2024/day_14/day_14.rs"
 
 
 [[bin]]
-name = "2024-15"
-path = "../events/year_2024/day_15/day_15.rs"
-
-
-[[bin]]
 name = "2024-16"
 path = "../events/year_2024/day_16/day_16.rs"
-
-
-[[bin]]
-name = "2024-17"
-path = "../events/year_2024/day_17/day_17.rs"
-
-
-[[bin]]
-name = "2024-18"
-path = "../events/year_2024/day_18/day_18.rs"
-
-
-[[bin]]
-name = "2024-19"
-path = "../events/year_2024/day_19/day_19.rs"
-
-
-[[bin]]
-name = "2024-20"
-path = "../events/year_2024/day_20/day_20.rs"
-
-
-[[bin]]
-name = "2024-21"
-path = "../events/year_2024/day_21/day_21.rs"
-
-
-[[bin]]
-name = "2024-22"
-path = "../events/year_2024/day_22/day_22.rs"
-
-
-[[bin]]
-name = "2024-23"
-path = "../events/year_2024/day_23/day_23.rs"
-
-
-[[bin]]
-name = "2024-24"
-path = "../events/year_2024/day_24/day_24.rs"
-
-
-[[bin]]
-name = "2024-25"
-path = "../events/year_2024/day_25/day_25.rs"
 
 
 [[bin]]
@@ -1331,3 +657,8 @@ path = "../events/year_2025/day_11/day_11.rs"
 [[bin]]
 name = "2025-12"
 path = "../events/year_2025/day_12/day_12.rs"
+
+
+[[bin]]
+name = "2026-01"
+path = "../events/year_2026/day_01/day_01.rs"

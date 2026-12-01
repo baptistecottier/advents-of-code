@@ -30,16 +30,31 @@ macro_rules! main {
         fn main() {
             let year = &module_path!()[..4];
             let day = &module_path!()[5..];
-            let puzzle_input = read_to_string(
-                format!("../events/year_{}/day_{}/day_{}.input", year, day, day).trim_end(),
-            )
-            .expect("File does not exist");
+            let puzzle_input = aoc::puzzle_input(year, day);
 
             let input = preprocessing(puzzle_input.as_str());
 
             println!("{:?}", (part_1(input.clone()), part_2(input)));
         }
     };
+}
+
+/// Puzzle input of a given day: its `.input` file if there is one, otherwise the copy kept
+/// by Puzzle Submitter in `.puzzle-submitter/aoc.json`. Both paths are relative to `rustfw/`.
+pub fn puzzle_input(year: &str, day: &str) -> String {
+    let path = format!("../events/year_{year}/day_{day}/day_{day}.input");
+    if let Ok(input) = std::fs::read_to_string(&path) {
+        return input;
+    }
+    let store = std::fs::read_to_string("../.puzzle-submitter/aoc.json")
+        .unwrap_or_else(|_| panic!("Neither {path} nor the Puzzle Submitter store exists"));
+    let store: serde_json::Value =
+        serde_json::from_str(&store).expect("Puzzle Submitter store is not valid JSON");
+    store[year][day.trim_start_matches('0')]["1"]
+        .as_str()
+        .unwrap_or_else(|| panic!("No input for {year}/{day} in the Puzzle Submitter store"))
+        .trim_end_matches('\n')
+        .to_string()
 }
 
 pub fn rev_slice(input: &[u32]) -> Vec<u32> {
