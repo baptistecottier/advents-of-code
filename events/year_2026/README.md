@@ -4,17 +4,17 @@
 
 | | Python | Rust |
 | :-- | --: | --: |
-| Stars | 2/24 | 2/24 |
-| `█` solved in under 10 s | 1 | 1 |
+| Stars | 4/24 | 4/24 |
+| `█` solved in under 10 s | 2 | 2 |
 | `▓` solved in under 5 min | 0 | 0 |
 | `░` one part only | 0 | 0 |
-| ` ` not solved | 11 | 11 |
-| Time of solved days | 8 ms | 10 ms |
+| ` ` not solved | 10 | 10 |
+| Time of solved days | 9 ms | 17 ms |
 
 | Day | Puzzle | Python |  | Rust |  |
 | --: | :-- | :-- | --: | :-- | --: |
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | `█` [★★](day_01/day_01.py) | 8 ms | `█` [★★](day_01/day_01.rs) | 10 ms |
-| 2 | [Day 2](https://adventofcode.com/2026/day/2) | ` ` ☆☆ |  | ` ` ☆☆ |  |
+| 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | `█` [★★](day_02/day_02.py) | < 1 ms | `█` [★★](day_02/day_02.rs) | 7 ms |
 | 3 | [Day 3](https://adventofcode.com/2026/day/3) | ` ` ☆☆ |  | ` ` ☆☆ |  |
 | 4 | [Day 4](https://adventofcode.com/2026/day/4) | ` ` ☆☆ |  | ` ` ☆☆ |  |
 | 5 | [Day 5](https://adventofcode.com/2026/day/5) | ` ` ☆☆ |  | ` ` ☆☆ |  |
@@ -26,4 +26,4 @@
 | 11 | [Day 11](https://adventofcode.com/2026/day/11) | ` ` ☆☆ |  | ` ` ☆☆ |  |
 | 12 | [Day 12](https://adventofcode.com/2026/day/12) | ` ` ☆☆ |  | ` ` ☆☆ |  |
 
-<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 1 December 2026</sub>
+<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 2 December 2026</sub>
