@@ -4,23 +4,23 @@
 
 | | Python | Rust |
 | :-- | --: | --: |
-| Stars | 50/50 | 0/50 |
-| `█` solved in under 10 s | 23 | 0 |
+| Stars | 50/50 | 16/50 |
+| `█` solved in under 10 s | 23 | 8 |
 | `▓` solved in under 5 min | 2 | 0 |
 | `░` one part only | 0 | 0 |
-| ` ` not solved | 0 | 25 |
-| Time of solved days | 58.5 s | – |
+| ` ` not solved | 0 | 17 |
+| Time of solved days | 58.5 s | 27 ms |
 
 | Day | Puzzle | Python |  | Rust |  |
 | --: | :-- | :-- | --: | :-- | --: |
-| 1 | [Report Repair](https://adventofcode.com/2020/day/1) | `█` [★★](day_01/day_01.py) | 138 ms | ` ` [☆☆](day_01/day_01.rs) | error |
-| 2 | [Password Philosophy](https://adventofcode.com/2020/day/2) | `█` [★★](day_02/day_02.py) | 14 ms | ` ` [☆☆](day_02/day_02.rs) | error |
-| 3 | [Toboggan Trajectory](https://adventofcode.com/2020/day/3) | `█` [★★](day_03/day_03.py) | < 1 ms | ` ` [☆☆](day_03/day_03.rs) | error |
-| 4 | [Passport Processing](https://adventofcode.com/2020/day/4) | `█` [★★](day_04/day_04.py) | < 1 ms | ` ` [☆☆](day_04/day_04.rs) | error |
-| 5 | [Binary Boarding](https://adventofcode.com/2020/day/5) | `█` [★★](day_05/day_05.py) | 1 ms | ` ` [☆☆](day_05/day_05.rs) | error |
-| 6 | [Custom Customs](https://adventofcode.com/2020/day/6) | `█` [★★](day_06/day_06.py) | 2 ms | ` ` [☆☆](day_06/day_06.rs) | error |
-| 7 | [Handy Haversacks](https://adventofcode.com/2020/day/7) | `█` [★★](day_07/day_07.py) | 72 ms | ` ` [☆☆](day_07/day_07.rs) | error |
-| 8 | [Handheld Halting](https://adventofcode.com/2020/day/8) | `█` [★★](day_08/day_08.py) | 3 ms | ` ` [☆☆](day_08/day_08.rs) | error |
+| 1 | [Report Repair](https://adventofcode.com/2020/day/1) | `█` [★★](day_01/day_01.py) | 138 ms | `█` [★★](day_01/day_01.rs) | 4 ms † |
+| 2 | [Password Philosophy](https://adventofcode.com/2020/day/2) | `█` [★★](day_02/day_02.py) | 14 ms | `█` [★★](day_02/day_02.rs) | 3 ms † |
+| 3 | [Toboggan Trajectory](https://adventofcode.com/2020/day/3) | `█` [★★](day_03/day_03.py) | < 1 ms | `█` [★★](day_03/day_03.rs) | 3 ms † |
+| 4 | [Passport Processing](https://adventofcode.com/2020/day/4) | `█` [★★](day_04/day_04.py) | < 1 ms | `█` [★★](day_04/day_04.rs) | 3 ms † |
+| 5 | [Binary Boarding](https://adventofcode.com/2020/day/5) | `█` [★★](day_05/day_05.py) | 1 ms | `█` [★★](day_05/day_05.rs) | 3 ms † |
+| 6 | [Custom Customs](https://adventofcode.com/2020/day/6) | `█` [★★](day_06/day_06.py) | 2 ms | `█` [★★](day_06/day_06.rs) | 3 ms † |
+| 7 | [Handy Haversacks](https://adventofcode.com/2020/day/7) | `█` [★★](day_07/day_07.py) | 72 ms | `█` [★★](day_07/day_07.rs) | 6 ms † |
+| 8 | [Handheld Halting](https://adventofcode.com/2020/day/8) | `█` [★★](day_08/day_08.py) | 3 ms | `█` [★★](day_08/day_08.rs) | 3 ms † |
 | 9 | [Encoding Error](https://adventofcode.com/2020/day/9) | `█` [★★](day_09/day_09.py) | 74 ms | ` ` ☆☆ |  |
 | 10 | [Adapter Array](https://adventofcode.com/2020/day/10) | `█` [★★](day_10/day_10.py) | < 1 ms | ` ` ☆☆ |  |
 | 11 | [Seating System](https://adventofcode.com/2020/day/11) | `█` [★★](day_11/day_11.py) | 3.7 s | ` ` ☆☆ |  |
@@ -39,4 +39,4 @@
 | 24 | [Lobby Layout](https://adventofcode.com/2020/day/24) | `█` [★★](day_24/day_24.py) | 529 ms | ` ` ☆☆ |  |
 | 25 | [Combo Breaker](https://adventofcode.com/2020/day/25) | `█` [★★](day_25/day_25.py) | 897 ms | ` ` ☆☆ |  |
 
-<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 4 December 2026</sub>
+<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>† measured on code that differs from the last commit<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 4 December 2026</sub>
