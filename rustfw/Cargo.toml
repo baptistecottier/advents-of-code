@@ -667,3 +667,8 @@ path = "../events/year_2026/day_01/day_01.rs"
 [[bin]]
 name = "2026-02"
 path = "../events/year_2026/day_02/day_02.rs"
+
+
+[[bin]]
+name = "2026-03"
+path = "../events/year_2026/day_03/day_03.rs"
