@@ -4,17 +4,17 @@
 
 | | Python | Rust |
 | :-- | --: | --: |
-| Stars | 50/50 | 2/50 |
-| `█` solved in under 10 s | 25 | 1 |
+| Stars | 50/50 | 0/50 |
+| `█` solved in under 10 s | 25 | 0 |
 | `▓` solved in under 5 min | 0 | 0 |
 | `░` one part only | 0 | 0 |
-| ` ` not solved | 0 | 24 |
-| Time of solved days | 18.2 s | 3 ms |
+| ` ` not solved | 0 | 25 |
+| Time of solved days | 18.2 s | – |
 
 | Day | Puzzle | Python |  | Rust |  |
 | --: | :-- | :-- | --: | :-- | --: |
-| 1 | [The Tyranny of the Rocket Equation](https://adventofcode.com/2019/day/1) | `█` [★★](day_01/day_01.py) | < 1 ms | `█` [★★](day_01/day_01.rs) | 3 ms † |
-| 2 | [1202 Program Alarm](https://adventofcode.com/2019/day/2) | `█` [★★](day_02/day_02.py) | < 1 ms | ` ` [☆☆](day_02/day_02.rs) | build error † |
+| 1 | [The Tyranny of the Rocket Equation](https://adventofcode.com/2019/day/1) | `█` [★★](day_01/day_01.py) | < 1 ms | ` ` [☆☆](day_01/day_01.rs) | error |
+| 2 | [1202 Program Alarm](https://adventofcode.com/2019/day/2) | `█` [★★](day_02/day_02.py) | < 1 ms | ` ` [☆☆](day_02/day_02.rs) | error |
 | 3 | [Crossed Wires](https://adventofcode.com/2019/day/3) | `█` [★★](day_03/day_03.py) | 46 ms | ` ` ☆☆ |  |
 | 4 | [Secure Container](https://adventofcode.com/2019/day/4) | `█` [★★](day_04/day_04.py) | 183 ms | ` ` ☆☆ |  |
 | 5 | [Sunny with a Chance of Asteroids](https://adventofcode.com/2019/day/5) | `█` [★★](day_05/day_05.py) | < 1 ms | ` ` ☆☆ |  |
@@ -39,4 +39,4 @@
 | 24 | [Planet of Discord](https://adventofcode.com/2019/day/24) | `█` [★★](day_24/day_24.py) | 345 ms | ` ` ☆☆ |  |
 | 25 | [Cryostasis](https://adventofcode.com/2019/day/25) | `█` [★★](day_25/day_25.py) | 1.9 s | ` ` ☆☆ |  |
 
-<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>† measured on code that differs from the last commit<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 4 December 2026</sub>
+<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 4 December 2026</sub>
