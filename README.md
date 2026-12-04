@@ -9,7 +9,7 @@ Solutions for [Advent of Code](https://adventofcode.com) in Python and Rust, sub
 
 | Year | Python | ★ | Rust | ★ |
 | :-- | :-- | --: | :-- | --: |
-| [2026](events/year_2026/README.md) | `████ ` `     ` `  ` | 8/24 | `███  ` `     ` `  ` | 6/24 |
+| [2026](events/year_2026/README.md) | `████ ` `     ` `  ` | 8/24 | `████ ` `     ` `  ` | 8/24 |
 | [2025](events/year_2025/README.md) | `█████` `█████` `██` | 24/24 | `     ` `     ` `  ` | 0/24 |
 | [2024](events/year_2024/README.md) | `█████` `█████` `█████` `█████` `█████` | 50/50 | `     ` `     ` `     ` `     ` `     ` | 0/50 |
 | [2023](events/year_2023/README.md) | `████░` `████ ` `█████` `███░ ` ` ██░ ` | 39/50 | `     ` `     ` `     ` `     ` `     ` | 0/50 |
@@ -21,7 +21,7 @@ Solutions for [Advent of Code](https://adventofcode.com) in Python and Rust, sub
 | [2017](events/year_2017/README.md) | `█████` `█████` `█████` `█████` `███▓█` | 50/50 | `     ` `     ` `     ` `     ` `     ` | 0/50 |
 | [2016](events/year_2016/README.md) | `████▓` `█████` `███▓█` `█████` `█████` | 50/50 | `     ` `     ` `     ` `     ` `     ` | 0/50 |
 | [2015](events/year_2015/README.md) | `█████` `█████` `█████` `█████` `█▓███` | 50/50 | `     ` `     ` `     ` `     ` `     ` | 0/50 |
-| **Total** | `█` 238 `▓` 9 `░` 5 ` ` 22 | **497/548** | `█` 3 `▓` 0 `░` 0 ` ` 271 | **6/548** |
+| **Total** | `█` 238 `▓` 9 `░` 5 ` ` 22 | **497/548** | `█` 4 `▓` 0 `░` 0 ` ` 270 | **8/548** |
 
 <sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>11 result(s) measured on uncommitted code, marked † on the year pages<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 4 December 2026</sub>
 <!-- scoreboard:end -->
