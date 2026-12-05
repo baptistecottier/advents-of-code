@@ -1,5 +1,5 @@
 {
-  "meta": {"timeout": 300, "machine": "Apple M3", "date": "2026-12-04", "python": "3.12.13", "rust": "1.99.0"},
+  "meta": {"timeout": 300, "machine": "Apple M3", "date": "2026-12-05", "python": "3.12.13", "rust": "1.99.0"},
   "years": {
   "2015": {
     "1": {"title": "Not Quite Lisp", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0003, "date": "2026-10-14", "code": "23788b5eb480"}, "rust": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0032, "date": "2026-10-14", "code": "73e8fc51b859"}},
@@ -290,7 +290,7 @@
     "2": {"title": "Fulminating Farmland", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0007, "date": "2026-12-02", "code": "01998cd4f4ad"}, "rust": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0069, "date": "2026-12-02", "code": "9c2fdb9f0163"}},
     "3": {"title": "Foggy Forest", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0457, "date": "2026-12-04", "code": "dd6d3f6dd6bf"}, "rust": {"status": "solved", "parts": ["ok", "ok"], "time": 0.1851, "date": "2026-12-04", "code": "66dedec62f9f"}},
     "4": {"title": "Perilous Pier", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0738, "date": "2026-12-04", "code": "1eda7b078a72"}, "rust": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0435, "date": "2026-12-04", "code": "cba5c7111689"}},
-    "5": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "842d8b969f57"}},
+    "5": {"title": "Rhythmic Factory", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0072, "date": "2026-12-05", "code": "b8f39d6385fd"}},
     "6": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "b19754173e11"}},
     "7": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "0685099785c3"}},
     "8": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "df2a237646de"}},
