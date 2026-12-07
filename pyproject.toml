@@ -11,6 +11,7 @@ dependencies = [
     "regex>=2026.1.15",
     "scipy>=1.13.1",
     "shapely>=2.0.7",
+    "sympy>=1.14.0",
     "z3-solver>=4.16.0.0",
 ]
 
