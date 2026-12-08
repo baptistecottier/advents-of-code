@@ -1,5 +1,5 @@
 {
-  "meta": {"timeout": 300, "machine": "Apple M3", "date": "2026-12-07", "python": "3.12.13", "rust": "1.99.0"},
+  "meta": {"timeout": 300, "machine": "Apple M3", "date": "2026-12-08", "python": "3.12.13", "rust": "1.99.0"},
   "years": {
   "2015": {
     "1": {"title": "Not Quite Lisp", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0003, "date": "2026-10-14", "code": "23788b5eb480"}, "rust": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0032, "date": "2026-10-14", "code": "73e8fc51b859"}},
@@ -293,7 +293,7 @@
     "5": {"title": "Rhythmic Factory", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0072, "date": "2026-12-05", "code": "b8f39d6385fd"}},
     "6": {"title": "Obscured Airfield", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0053, "date": "2026-12-06", "code": "ce8a4ffebfd5"}},
     "7": {"title": "Lava Flows", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.2826, "date": "2026-12-07", "code": "a7a2264f4420"}},
-    "8": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "df2a237646de"}},
+    "8": {"title": "Word Pass", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0001, "date": "2026-12-08", "code": "aa0a7f2ff3ae"}},
     "9": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "56159289e042"}},
     "10": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "3dd0b95b99dc"}},
     "11": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "c05a6cc45e06"}},

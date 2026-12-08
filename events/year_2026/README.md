@@ -4,11 +4,11 @@
 
 | | Python | Rust |
 | :-- | --: | --: |
-| Stars | 14/24 | 8/24 |
-| `█` solved in under 10 s | 7 | 4 |
+| Stars | 16/24 | 8/24 |
+| `█` solved in under 10 s | 8 | 4 |
 | `▓` solved in under 5 min | 0 | 0 |
 | `░` one part only | 0 | 0 |
-| ` ` not solved | 5 | 8 |
+| ` ` not solved | 4 | 8 |
 | Time of solved days | 424 ms | 245 ms |
 
 | Day | Puzzle | Python |  | Rust |  |
@@ -20,10 +20,10 @@
 | 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | `█` [★★](day_05/day_05.py) | 7 ms | ` ` ☆☆ |  |
 | 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | `█` [★★](day_06/day_06.py) | 5 ms | ` ` ☆☆ |  |
 | 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | `█` [★★](day_07/day_07.py) | 283 ms | ` ` ☆☆ |  |
-| 8 | [Day 8](https://adventofcode.com/2026/day/8) | ` ` [☆☆](day_08/day_08.py) | error † | ` ` ☆☆ |  |
+| 8 | [Word Pass](https://adventofcode.com/2026/day/8) | `█` [★★](day_08/day_08.py) | < 1 ms | ` ` ☆☆ |  |
 | 9 | [Day 9](https://adventofcode.com/2026/day/9) | ` ` [☆☆](day_09/day_09.py) | error † | ` ` ☆☆ |  |
 | 10 | [Day 10](https://adventofcode.com/2026/day/10) | ` ` [☆☆](day_10/day_10.py) | error † | ` ` ☆☆ |  |
 | 11 | [Day 11](https://adventofcode.com/2026/day/11) | ` ` [☆☆](day_11/day_11.py) | error † | ` ` ☆☆ |  |
 | 12 | [Day 12](https://adventofcode.com/2026/day/12) | ` ` [☆☆](day_12/day_12.py) | error † | ` ` ☆☆ |  |
 
-<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>† measured on code that differs from the last commit<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 7 December 2026</sub>
+<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>† measured on code that differs from the last commit<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 8 December 2026</sub>

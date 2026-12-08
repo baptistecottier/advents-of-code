@@ -39,4 +39,4 @@
 | 24 | [Planet of Discord](https://adventofcode.com/2019/day/24) | `█` [★★](day_24/day_24.py) | 345 ms | ` ` ☆☆ |  |
 | 25 | [Cryostasis](https://adventofcode.com/2019/day/25) | `█` [★★](day_25/day_25.py) | 1.9 s | ` ` ☆☆ |  |
 
-<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>† measured on code that differs from the last commit<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 7 December 2026</sub>
+<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>† measured on code that differs from the last commit<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 8 December 2026</sub>
