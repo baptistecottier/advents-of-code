@@ -1,5 +1,5 @@
 {
-  "meta": {"timeout": 300, "machine": "Apple M3", "date": "2026-12-08", "python": "3.12.13", "rust": "1.99.0"},
+  "meta": {"timeout": 300, "machine": "Apple M3", "date": "2026-12-11", "python": "3.12.13", "rust": "1.99.0"},
   "years": {
   "2015": {
     "1": {"title": "Not Quite Lisp", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0003, "date": "2026-10-14", "code": "23788b5eb480"}, "rust": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0032, "date": "2026-10-14", "code": "73e8fc51b859"}},
@@ -296,7 +296,7 @@
     "8": {"title": "Word Pass", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0001, "date": "2026-12-08", "code": "aa0a7f2ff3ae"}},
     "9": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "56159289e042"}},
     "10": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "3dd0b95b99dc"}},
-    "11": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "c05a6cc45e06"}},
+    "11": {"title": "Sprawling Warehouse", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0077, "date": "2026-12-11", "code": "37e15c524f43"}},
     "12": {"title": null, "python": {"status": "error", "parts": ["missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "e0e3f07a36e6"}}
   }
   }
