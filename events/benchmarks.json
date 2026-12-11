@@ -294,7 +294,7 @@
     "6": {"title": "Obscured Airfield", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0053, "date": "2026-12-06", "code": "ce8a4ffebfd5"}},
     "7": {"title": "Lava Flows", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.2826, "date": "2026-12-07", "code": "a7a2264f4420"}},
     "8": {"title": "Word Pass", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0001, "date": "2026-12-08", "code": "aa0a7f2ff3ae"}},
-    "9": {"title": null, "python": {"status": "error", "parts": ["missing", "missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "56159289e042"}},
+    "9": {"title": "Peaceful Parlor", "python": {"status": "wrong", "parts": ["ok", "missing"], "time": 0.0164, "date": "2026-12-11", "code": "d2008d7eac30"}},
     "10": {"title": "Icy Expanse", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 2.5432, "date": "2026-12-11", "code": "752eb3049b2d"}},
     "11": {"title": "Sprawling Warehouse", "python": {"status": "solved", "parts": ["ok", "ok"], "time": 0.0077, "date": "2026-12-11", "code": "37e15c524f43"}},
     "12": {"title": null, "python": {"status": "error", "parts": ["missing"], "time": null, "date": "2026-12-04", "error": "no input", "code": "e0e3f07a36e6"}}
