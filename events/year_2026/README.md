@@ -4,12 +4,12 @@
 
 | | Python | Rust |
 | :-- | --: | --: |
-| Stars | 21/24 | 8/24 |
-| `█` solved in under 10 s | 10 | 4 |
+| Stars | 22/24 | 8/24 |
+| `█` solved in under 10 s | 11 | 4 |
 | `▓` solved in under 5 min | 0 | 0 |
 | `░` one part only | 1 | 0 |
-| ` ` not solved | 1 | 8 |
-| Time of solved days | 3.0 s | 245 ms |
+| ` ` not solved | 0 | 8 |
+| Time of solved days | 3.3 s | 245 ms |
 
 | Day | Puzzle | Python |  | Rust |  |
 | --: | :-- | :-- | --: | :-- | --: |
@@ -24,6 +24,6 @@
 | 9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | `░` [★☆](day_09/day_09.py) | 16 ms | ` ` ☆☆ |  |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | `█` [★★](day_10/day_10.py) | 2.5 s | ` ` ☆☆ |  |
 | 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | `█` [★★](day_11/day_11.py) | 8 ms | ` ` ☆☆ |  |
-| 12 | [Day 12](https://adventofcode.com/2026/day/12) | ` ` [☆☆](day_12/day_12.py) | error † | ` ` ☆☆ |  |
+| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | `█` [★☆](day_12/day_12.py) | 342 ms | ` ` ☆☆ |  |
 
-<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>† measured on code that differs from the last commit<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 11 December 2026</sub>
+<sub>`█` solved in under 10 s &emsp; `▓` solved in under 5 min &emsp; `░` one part only &emsp; ` ` not solved<br>Python 3.12.13 · Rust 1.99.0 (release) · Apple M3 · 13 December 2026</sub>
